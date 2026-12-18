@@ -13,7 +13,7 @@ public class Basics {
 //        }
 
         // for loop
-        for(int count = 1; count != 5; count++) {
+        for(int count = 1; count != 6; count++) {
             System.out.println(count);
         }
     }
